@@ -37,11 +37,11 @@
   - Bloque 3. Prestadores de servicio Cloud Computing. https://213.236.4.181:16444/index.php/s/tAHf85soL3IQO1c
   - Bloque 4. Usuarios de servicios Cloud Computing. https://213.236.4.181:16444/index.php/s/CjKj63vBZyiPjYy
 - Práctica 1. 24/5/24. Implantando Cloud Segura. 
-  - Versión Word de la práctica 1. https://213.236.4.181:16444/index.php/s/PYYAeDRS1HlPBAP
-  - Guion práctica 1. https://213.236.4.181:16444/index.php/s/HlXeT1ja5x7XPNP
+  - Versión Word de la práctica 1. https://213.236.4.181:16444/index.php/s/yQXf2GuHRjR3Wpy
+  - Guion práctica 1. https://213.236.4.181:16444/index.php/s/wcffidpSp3VTsXH 
 - Práctica 2. 25/5/24. Usuario de servicios de Cloud. 
   - Versión Word de la práctica 2. https://213.236.4.181:16444/index.php/s/jrfscKet9QAVlsP
-  - Guion práctica 2. https://213.236.4.181:16444/index.php/s/OZFS4Kr5IfphwKy
+  - Guion práctica 2. https://213.236.4.181:16444/index.php/s/dF707AmKorq5q4D
 ## Enlaces interesantes para el futuro
 
 - Guía de seguridad en Cloud de la CSA. https://213.236.4.181:16444/index.php/s/2GC4ci3hf8je2nq
