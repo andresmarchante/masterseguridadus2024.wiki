@@ -34,8 +34,8 @@
   - Bloque 1. Fundamentos Tecnología Cloud.https://213.236.4.181:16444/index.php/s/oz1y9WR2DFZpt2g
   - Bloque 2. Relación tecnología-negocio.https://213.236.4.181:16444/index.php/s/Xawg25n7QjDn9lb
 - Clase 2. Teoría. 18/05/24.
-  - Bloque 3. Prestadores de servicio Cloud Computing. https://213.236.4.181:16444/index.php/s/tISYSrpd4RBYWSh
-  - Bloque 4. Usuarios de servicios Cloud Computing. https://213.236.4.181:16444/index.php/s/W7wmBF4louwOTp6
+  - Bloque 3. Prestadores de servicio Cloud Computing. https://213.236.4.181:16444/index.php/s/tAHf85soL3IQO1c
+  - Bloque 4. Usuarios de servicios Cloud Computing. https://213.236.4.181:16444/index.php/s/CjKj63vBZyiPjYy
 - Práctica 1. 24/5/24. Implantando Cloud Segura. 
   - Versión Word de la práctica 1. https://213.236.4.181:16444/index.php/s/PYYAeDRS1HlPBAP
   - Guion práctica 1. https://213.236.4.181:16444/index.php/s/HlXeT1ja5x7XPNP
