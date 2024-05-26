@@ -52,3 +52,13 @@
 
  - credenciales del usuario del desktop de salto (la puede pedir al abrir el navegador Chrome): lab-client
  - pin de conexión al escritorio de salto: 062022
+
+# Enlaces a certificaciones y cursos oficiales en materia de cloud services
+
+- Openstack COA: https://www.openstack.org/coa/
+- Redhat Openstack Certification: https://connect.redhat.com/en/partner-with-us/red-hat-openstack-certification
+- Redhat Certified Engineer in RH Openstack: https://www.redhat.com/en/services/certification/rhce-red-hat-openstack
+- Curso para securización de Openstack: https://www.nobleprog.cn/en/cc/ossec
+- Distintos caminos de certificacion en AWS: https://tech.immune.institute/master-cloud-computing-online?utm_term=aws%20certification%20path&utm_campaign=2406VCCO_GO_BUS_ESP_INCIBE&utm_source=adwords&utm_medium=ppc&hsa_acc=8660896980&hsa_cam=20777321969&hsa_grp=154906439759&hsa_ad=680944186754&hsa_src=g&hsa_tgt=kwd-299647488878&hsa_kw=aws%20certification%20path&hsa_mt=b&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=Cj0KCQjwu8uyBhC6ARIsAKwBGpRsLh2tIac_TLHuhAuz3DruV770KVmkkS61ATt_irAbMzM7GzJrBdMaAvmeEALw_wcB
+- Azure security certified engineer: https://learn.microsoft.com/es-es/credentials/certifications/azure-security-engineer/?practice-assessment-type=certification
+
